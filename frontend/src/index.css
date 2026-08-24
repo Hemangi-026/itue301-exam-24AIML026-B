@@ -1,21 +1,149 @@
+/* General page styling */
 body {
+  margin: 0;
+  padding: 20px;
   font-family: Arial, sans-serif;
-  margin: 20px;
+  background-color: #f5f5f5;
+  color: #222;
 }
 
-.trainer-card {
-  border: 1px solid #ccc;
+/* Navigation */
+nav {
+  background-color: #222;
   padding: 15px;
-  margin: 10px 0;
+  margin-bottom: 25px;
+  border-radius: 6px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-right: 20px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #4caf50;
+}
+
+/* Main headings */
+h1 {
+  color: #222;
+  margin-bottom: 20px;
+}
+
+h2 {
+  margin-top: 20px;
+  color: #333;
+}
+
+/* Trainer cards */
+.trainer-card {
   width: 300px;
+  padding: 15px;
+  margin: 12px 0;
+  background-color: white;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
 }
 
+.trainer-card h3 {
+  margin-top: 0;
+}
+
+/* Available trainer */
 .trainer-card.available {
-  border-left: 5px solid green;
-  background-color: #f0fff0;
+  border-left: 5px solid #28a745;
 }
 
+.available-text {
+  color: #28a745;
+  font-weight: bold;
+}
+
+/* Fully booked trainer */
 .trainer-card.booked {
-  border-left: 5px solid red;
-  background-color: #fff0f0;
+  border-left: 5px solid #dc3545;
+}
+
+.booked-text {
+  color: #dc3545;
+  font-weight: bold;
+}
+
+/* Booking form */
+form {
+  background-color: white;
+  padding: 20px;
+  max-width: 450px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+form div {
+  margin-bottom: 10px;
+}
+
+label {
+  display: inline-block;
+  min-width: 110px;
+  font-weight: bold;
+}
+
+input,
+select {
+  padding: 8px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #4caf50;
+}
+
+/* Current selection */
+section {
+  margin-bottom: 25px;
+}
+
+section:last-child {
+  background-color: white;
+  padding: 15px;
+  max-width: 450px;
+  border-radius: 8px;
+}
+
+hr {
+  margin: 30px 0;
+  border: 0;
+  border-top: 1px solid #ddd;
+}
+
+/* Login button / general buttons */
+button {
+  padding: 9px 18px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #388e3c;
+}
+
+.booking-message {
+  margin-top: 15px;
+  padding: 12px;
+  max-width: 450px;
+  background-color: #e8f5e9;
+  color: #2e7d32;
+  border: 1px solid #4caf50;
+  border-radius: 5px;
+  font-weight: bold;
 }
