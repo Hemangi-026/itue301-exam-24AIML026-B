@@ -1,0 +1,21 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+.trainer-card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin: 10px 0;
+  width: 300px;
+}
+
+.trainer-card.available {
+  border-left: 5px solid green;
+  background-color: #f0fff0;
+}
+
+.trainer-card.booked {
+  border-left: 5px solid red;
+  background-color: #fff0f0;
+}
